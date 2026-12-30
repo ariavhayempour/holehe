@@ -105,10 +105,6 @@ Rate limit? Change your IP.
 - [mxrch](https://github.com/mxrch) (and for the logo)
 - [novitae](https://github.com/novitae)
 
-## Donations
-
-For BTC Donations : 1FHDM49QfZX6pJmhjLE5tB2K6CaTLMZpXZ
-
 ## 📝 License
 
 [GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.fr.html)
